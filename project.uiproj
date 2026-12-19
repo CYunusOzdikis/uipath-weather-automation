@@ -1,0 +1,6 @@
+{
+  "Name": "Native_GoogleWeather_CahitYunusOzdikis",
+  "ProjectType": "Process",
+  "Description": "Google üzerinden dinamik şehir bilgisiyle hava durumu sorgulama ve sıcaklık değerini alma otomasyonu.",
+  "MainFile": "Main.xaml"
+}
